@@ -1,0 +1,10 @@
+[project]
+name = "Chronopy"
+version = "1.0.0"
+description = "ChronoPy"
+requires-python = ">=3.9"
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.tu_nombre.chronopy"
+product = "ChronoPy"
