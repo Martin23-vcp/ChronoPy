@@ -67,4 +67,4 @@ def main(page: ft.Page):
     import threading
     threading.Thread(target=actualizar, daemon=True).start()
 
-ft.app(target=main)
+ft.run(main)
