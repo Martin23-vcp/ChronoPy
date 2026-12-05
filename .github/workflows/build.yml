@@ -16,7 +16,7 @@ jobs:
       - run: echo "$GITHUB_WORKSPACE/flutter/bin" >> $GITHUB_PATH
       - run: flutter --version
       - run: pip install flet
-      - run: echo y | flet build apk --verbose
+      - run: echo y | flet build apk --split-per-abi --verbose
       - uses: actions/upload-artifact@v4
         with:
           name: ChronoPy-apk
